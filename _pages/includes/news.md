@@ -1,8 +1,9 @@
 # 🔥 News
+- *2026.12*：Two papers are accepted by the Annual AAAI Conference on Artificial Intelligence (AAAI 2027).
 - *2026.11*: Best Paper Award of ACM International Conference on Multimedia 2026.
-- *2026.10*: One article is accepted by IEEE Internet of Things Journal.
-- *2026.07*: One article is accepted by ACM International Conference on Multimedia 2026.
-- *2026.05*: Three articles are accepted by International Joint Conferences on Artificial Intelligence 2026.
+- *2026.10*: One paper is accepted by IEEE Internet of Things Journal.
+- *2026.07*: One paper is accepted by ACM International Conference on Multimedia 2026.
+- *2026.05*: Three papers are accepted by International Joint Conferences on Artificial Intelligence 2026.
 
 # Academic Activities
 - Associate Editor of IEEE Transactions on Image Processing
